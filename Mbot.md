@@ -16,7 +16,7 @@ be identical twins (although they still have subtle differences).
 
 To know a bit more about the robot hardware details check [this](http://users.isr.ist.utl.pt/~jseq/MOnarCH/Deliverables/D2.2.1_update.pdf), in particular pages 48-51 to consult the robot operation manual.
 
-List of basic skills of mbot:
+##  Basic skills of mbot:
 - Safely turning on/off and charging the robot
 - Access the robots using the aliases `mbot` and `mbot7`
 - Bringing up the robot using the alias `bringup_mbot` (or the super short alias `bm`), or `bringup_sim` for the simulated version of our robot and testbed.
