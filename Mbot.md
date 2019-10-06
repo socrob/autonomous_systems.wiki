@@ -79,3 +79,8 @@ export ROS_MASTER_URI=http://<MBOT_IP>:11311 && export ROS_IP=`get_interface_tha
 
 ##  Resources
 
+* [SocRob@Home page](https://irsgroup.isr.tecnico.ulisboa.pt/projects/socrob-home/)
+* [SocRob@Home open source GitHub repositories](https://github.com/socrob)
+* [Mbot robot manuals (MOnarCH project deliverables)](http://users.isr.ist.utl.pt/~jseq/MOnarCH/Deliverables/D2.2.1_update.pdf)
+* [SocRob@Home Facebook page](https://www.facebook.com/socrob.teams/)
+* [SocRob@Home Youtube page](https://www.youtube.com/channel/UCKbYd3H_vSW4ZSD-yn-4-6w)
