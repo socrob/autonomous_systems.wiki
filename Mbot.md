@@ -18,6 +18,7 @@ To know a bit more about the robot hardware details check [this](http://users.is
 
 ##  System Description
 
+TODO
 
 ## System Setup
 
