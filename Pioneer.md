@@ -1,9 +1,8 @@
-In today's lab we are going to work with the real hardware: [pioneer robot](http://www.mobilerobots.com/ResearchRobots/PioneerP3DX.aspx)
-
 Pioneer robot driver installation
 ===
 
-You can find the pioneer datasheet in the [resources folder](https://github.com/socrob/autonomous_systems/tree/master/resources)
+You can find the [pioneer robot](http://www.mobilerobots.com/ResearchRobots/PioneerP3DX.aspx)
+ datasheet in the [resources folder](https://github.com/socrob/autonomous_systems/tree/master/resources)
 
 There are Open source C++ development libraries ([ARIA](http://www.mobilerobots.com/Software/ARIA.aspx)) provided by the manufacturer to control the robot via serial port. These libraries are ROS independent, however there is also a ROS wrapper available here : [rosaria ROS wrapper](http://wiki.ros.org/ROSARIA)
 
