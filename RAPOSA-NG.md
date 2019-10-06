@@ -22,6 +22,22 @@ The body of [RAPOSA-NG](https://www.youtube.com/watch?v=nFbvKlTBeBM) is composed
 
 ## System Setup 
 
+TODO
+
 ## Extra Resources 
 
+### Publications:
 
+* [Search and Rescue Robots: The Civil Protection Teams of the Future](http://ieeexplore.ieee.org/document/6328074/)
+
+* [Combining monocular and stereo vision in 6D-SLAM for the localization of a tracked wheel robot](https://ieeexplore.ieee.org/document/6523876)
+
+* [A Physics-based Optimization Approach for Path Planning on Rough Terrains](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7347778)
+
+* [Combining monocular and stereo vision in 6D-SLAM for the localization of a tracked wheel robot](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6523876)
+
+
+### Thesis:
+
+* [Simultaneous Localization and Mapping using Vision
+for Search and Rescue Robots](http://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/2992_simultaneous.pdf)
