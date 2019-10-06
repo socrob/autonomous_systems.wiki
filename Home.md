@@ -6,6 +6,6 @@ System Setup
 
 Robots:
 
-- Pioneer
+- [Pioneer](pioneer)
 - Raposa
 - [Mbot](mbot)
