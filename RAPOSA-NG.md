@@ -22,6 +22,6 @@ The body of [RAPOSA-NG](https://www.youtube.com/watch?v=nFbvKlTBeBM) is composed
 
 ## System Setup 
 
-## Resources 
+## Extra Resources 
 
 
