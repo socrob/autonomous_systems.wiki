@@ -16,10 +16,6 @@ be identical twins (although they still have subtle differences).
 To know a bit more about the robot hardware details check [this](http://users.isr.ist.utl.pt/~jseq/MOnarCH/Deliverables/D2.2.1_update.pdf), in particular pages 48-51 to consult the robot operation manual.
 
 
-##  System Description
-
-TODO
-
 ## System Setup
 
 ### Network Setup: 
