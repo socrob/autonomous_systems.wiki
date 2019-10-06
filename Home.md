@@ -7,5 +7,5 @@ System Setup
 Robots:
 
 - [Pioneer](pioneer)
-- Raposa
+- [RAPOSA-NG](raposa-ng)
 - [Mbot](mbot)
