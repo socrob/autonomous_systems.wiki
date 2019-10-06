@@ -26,15 +26,15 @@ TODO
 
 In order to connect to the robot you should **setup your network** as described in the following [link](mbot_network_setup)
 
-### Connect your pc to the robot
+### Connect to the robot
 
-To connect (remotely) to the robot you should use the following command:
+To connect (remotely) your pc to the robot you should use the following command:
 
 ``` 
 ssh mbot@<ROBOT_IP> 
 ```
 
-* See robot's ip in the [link](mbot_network_setup)
+* See robot's ip in the [link](mbot_network_setup) (depends on the network and robot your using).
 
 
 
@@ -56,7 +56,26 @@ export ROS_MASTER_URI=http://<MBOT_IP>:11311 && export ROS_IP=`get_interface_tha
 
 ##  Safety and Warnings:
 
-1. 
+1. While working, always maintain the robot charging:
+         
+      1. press out the motor button (red button)
+      2. turn on the charger
+      3. connect the charger to the robot
+      4. press in the motor button (red button)
+      5. wait for the four clicks (sound) to confirm that is charging
+
+
+
+2. Once you finished using the robot, make sure the robot is switched off, by following the steps:
+         
+      1. in the robot's pc (ssh) type in the terminal: `poweroff`
+      2. Once the pc is off, turn off the button 'pc_nav' (white button)
+      3. press out the motor button (red button)
+      4. press out the power button (blue button)
+      5. disconnect the charger from the robot
+      6. turn off the charger
+
+   
 
 ##  Resources
 
