@@ -8,13 +8,13 @@
 
 The body of [RAPOSA-NG](https://www.youtube.com/watch?v=nFbvKlTBeBM) is composed of two parts: the main body (base), containing the on-board computer, power, motors and most electronic elements, and the frontal body, that can be raised or lowered to overcome obstacles and contains the cameras. Both these parts include tracks that aid the locomotion of the UGV in an unstructured environment. In what concerns hardware this robotic platform is currently equipped with the following Sensors/Components: 
 
-* 1  stereo  camera,  positioned  on  top  a  pan  &  tilt  structure  acting  as  gimbal  stabilizer  tofollow the direction that the operator is facing with the Head Mounted Display (HMD): [FLIR Bumblebee®2 1394a](https://www.flir.eu/products/bumblebee2-firewire/);
+* 1  stereo  camera,  positioned  on  top  a  pan  &  tilt  structure  acting  as  gimbal  stabilizer  to follow the direction that the operator is facing with the Head Mounted Display (HMD): [FLIR Bumblebee®2 1394a](https://www.flir.eu/products/bumblebee2-firewire/);
 
 * 1 RGBD camera,  positioned on the frontal area of the robot:  [Intel®RealSense™ D435](https://www.intelrealsense.com/depth-camera-d435/) 
 
 * 1 RGB camera, positioned on the back of the stereo camera
 
-* 1 laser rangefinder, positioned on top of a pitch & roll structure acting as gimbal stabi-lizer to maintain the laser scans in a horizontal plane and increase the robustness of themapping while traveling in irregular terrain: [Hokuyo® UTM-30LX](https://www.hokuyo-aut.jp/search/single.php?serial=169)
+* 1 laser rangefinder, positioned on top of a pitch & roll structure acting as gimbal stabilizer to maintain the laser scans in a horizontal plane and increase the robustness of the mapping while traveling in irregular terrain: [Hokuyo® UTM-30LX](https://www.hokuyo-aut.jp/search/single.php?serial=169)
 
 * 2 wheel encoders (left and right tracks)
 
