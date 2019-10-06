@@ -2,7 +2,7 @@ Welcome to the autonomous_systems wiki!
 
 # Autonomous System Wiki Content:
 
-System Setup
+[System Setup](system_setup)
 
 Robots:
 
