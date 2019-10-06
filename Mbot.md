@@ -21,4 +21,41 @@ To know a bit more about the robot hardware details check [this](http://users.is
 
 ## System Setup
 
+### Network Setup: 
+
 In order to connect to the robot you should **setup your network** as described in the following [link](mbot_network_setup)
+
+### Connect your pc to the robot
+
+To connect (remotely) to the robot you should use the following command:
+
+``` 
+ssh mbot@<ROBOT_IP> 
+```
+
+* See robot's ip in the [link](mbot_network_setup)
+
+
+
+### Launch the robot's basic functionalities (in the remote pc):
+
+```
+bringup_mbot
+```
+
+### Launch your nodes in your (local) pc:
+
+To be able to connect to the roscore (runnning in the robot's pc) you should setup your ROS environment variables:
+
+```
+export ROS_MASTER_URI=http://<MBOT_IP>:11311 && export ROS_IP=`get_interface_that_pings <MBOT_IP> | get_ip_of_interface` 
+```
+
+
+
+##  Safety and Warnings:
+
+1. 
+
+##  Resources
+
