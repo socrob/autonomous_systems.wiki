@@ -22,7 +22,26 @@ The body of [RAPOSA-NG](https://www.youtube.com/watch?v=nFbvKlTBeBM) is composed
 
 ## System Setup 
 
-TODO
+### Network Setup (Wifi)
+
+* Name: `raposangnet`
+* Password: `net_raposa_ng`
+
+### Connect to RAPOSA-NG:
+
+* `ssh raposang@192.168.0.250` to enter the remote pc
+* `export ROS_MASTER_URI=http://192.168.0.250:11311` to listen to the topics
+
+### Launch the system:
+
+```
+tmux
+roscd
+./raposang_init_nodes.bash
+ctrl+B
+```
+
+You can now access the roscore in your pc (don't forget to export the ROS_MASTER_URI)
 
 ## Extra Resources 
 
