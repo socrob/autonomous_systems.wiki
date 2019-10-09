@@ -1,4 +1,4 @@
-### ROAH25 network setup
+### ROAH24 network setup
 
 ### mbot5
 
