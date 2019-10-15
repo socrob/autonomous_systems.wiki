@@ -1,10 +1,5 @@
 Install initial pkgs
 =================
-
-    sudo apt-get install git
-
-Only for the robots and the server:
-
     sudo apt-get install ssh
 
 Generate ssh keys
