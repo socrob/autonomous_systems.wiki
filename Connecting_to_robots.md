@@ -13,7 +13,8 @@ Generate ssh keys
 
 Copy your ssh keys to the remote pc
 =================
-    edit the file
+
+In a different terminal edit the file
  
 `~/.ssh/authorized_keys`
 
