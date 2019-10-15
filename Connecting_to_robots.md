@@ -1,4 +1,7 @@
-Install initial pkgs
+To enter the robots (RAPOSA-NG and MBot) without need to insert the password every time you enter the remote pc, you should follow the steps: 
+
+
+Install  initial pkgs
 =================
     sudo apt-get install ssh
 
