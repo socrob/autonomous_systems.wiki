@@ -39,6 +39,7 @@ tmux
 roscd
 ./raposang_init_nodes.bash
 ctrl+B
+C
 ```
 
 You can now access the roscore in your pc (don't forget to export the ROS_MASTER_URI)
