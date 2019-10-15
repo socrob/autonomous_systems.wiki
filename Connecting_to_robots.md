@@ -19,6 +19,6 @@ Copy your ssh keys to the remote pc
 
 In a different terminal edit the file
  
-`~/.ssh/authorized_keys`
+` nano ~/.ssh/authorized_keys`
 
 add your ssh key to the last line of the file
