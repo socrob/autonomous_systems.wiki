@@ -30,9 +30,9 @@ To connect (remotely) your pc to the robot you should use the following command:
 ssh socrob@<ROBOT_IP> 
 ```
 
-* See robot's ip in the [link](mbot_network_setup) (depends on the network and robot your using).
+( mbot5: 10.2.0.23)
 
-
+( mbot7: 10.2.0.21)
 
 ### Launch the robot's basic functionalities (in the remote pc):
 
