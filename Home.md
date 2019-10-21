@@ -12,3 +12,10 @@ Welcome to the autonomous_systems wiki!
     - [RAPOSA-NG](raposa-ng)
     - [Mbot](mbot)
 
+
+
+## Book time slots with the robots
+
+To book the robots you should find the available slots in this [link](https://robotbooking.skedda.com/booking).
+
+Additionally, when booking **MBOT** you must also book the @Home Testbed in the [link](https://irsgroup.skedda.com/booking). 
