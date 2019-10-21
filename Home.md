@@ -16,6 +16,8 @@ Welcome to the autonomous_systems wiki!
 
 ## Book time slots with the robots
 
-To book the robots you should find the available slots in this [link](https://robotbooking.skedda.com/booking).
+* To book the robots you should find the available slots in this [link](https://robotbooking.skedda.com/booking).
 
-Additionally, when booking **MBOT** you must also book the @Home Testbed in the [link](https://irsgroup.skedda.com/booking). 
+* When booking **MBOT** you must also book the @Home Testbed in the [link](https://irsgroup.skedda.com/booking). 
+
+* You can also book time slots for problem solving with the teaching assistant (Rute Luz) in the "Problem Solving" section of the [link](https://robotbooking.skedda.com/booking).
