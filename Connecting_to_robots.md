@@ -3,7 +3,10 @@ To enter the robots (RAPOSA-NG and MBot) without need to insert the password eve
 
 Install  initial pkgs
 =================
+
+```
     sudo apt-get install ssh
+```
 
 Generate ssh keys
 =================
@@ -19,6 +22,8 @@ Copy your ssh keys to the remote pc
 
 In a different terminal edit the file
  
-` nano ~/.ssh/authorized_keys`
+```
+    nano ~/.ssh/authorized_keys
+```
 
 add your ssh key to the last line of the file
