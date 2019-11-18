@@ -20,7 +20,7 @@ To know a bit more about the robot hardware details check [this](http://users.is
 
 ### Network Setup: 
 
-Connect to ROAH24
+Connect to ROAH24 wifi network
 
 ### Connect to the robot
 
@@ -39,6 +39,14 @@ ssh socrob@<ROBOT_IP>
 ```
 bringup_mbot
 ```
+
+### Launch the robot's localization funcionalities (in the remote pc):
+
+```
+dwa
+```
+
+ensure  that the robot is localized by visualizing the amcl particles in rviz 
 
 ### Launch your nodes in your (local) pc:
 
