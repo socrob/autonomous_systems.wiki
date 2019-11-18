@@ -20,7 +20,7 @@ To know a bit more about the robot hardware details check [this](http://users.is
 
 ### Network Setup: 
 
-In order to connect to the robot you should **setup your network** as described in the following [link](mbot_network_setup)
+Connect to ROAH24
 
 ### Connect to the robot
 
@@ -30,7 +30,7 @@ To connect (remotely) your pc to the robot you should use the following command:
 ssh socrob@<ROBOT_IP> 
 ```
 
-( mbot5: 10.2.0.23)
+( mbot5: 10.1.15.14)
 
 ( mbot7: 10.2.0.21)
 
