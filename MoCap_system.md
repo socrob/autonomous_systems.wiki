@@ -57,4 +57,6 @@ The settings should look similar to the following:
 
 This local interface communicates with ROAH24.
 
+# Acknowledgements
 
+Special thanks to the students Pedro Santos, João Pinho, João Freitas and João Revés for developing and sharing this wiki page.
