@@ -5,6 +5,7 @@ Welcome to the autonomous_systems wiki!
 * [System Setup](system_setup)
 * [Connect to the robot (ssh)](connecting_to_robots)
 * [Git: Most used git commands](tips_and_tools_git)
+* [Ground Truth System: Instruction to use MoCap](mocap_system)
 
 * Robots:
 
