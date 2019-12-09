@@ -2,8 +2,9 @@
 On your catkin workspace src folder:
     
     git clone https://github.com/ros-drivers/mocap_optitrack.git
-    cd ..
-    catkin_make
+    cd mocap_optitrack
+    catkin build --this
+    source ~/.bashrc
     vim /src/mocap_optitrack/config/mocap.yaml
     
 You should have the following:
