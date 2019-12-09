@@ -51,10 +51,10 @@ Move it around and see the corresponding movement.
 
 The settings should look similar to the following:
 
-![hello](resources/mbot_world_model/maps/isr-lab/map.pgm)
+![Optitrack Streaming Engine](https://github.com/socrob/autonomous_systems/blob/master/resources/img/optitrack_settings.PNG "OptiTrack Streaming Engine")
 
-![Optitrack Streaming Engine](img/optitrack_settings.PNG "OptiTrack Streaming Engine")
-
-![Rigid Body](img/optitrack_settings_2.PNG "Rigid Body")
+![Rigid Body](https://github.com/socrob/autonomous_systems/blob/master/resources/img/optitrack_settings_2.PNG "Rigid Body")
 
 This local interface communicates with ROAH24.
+
+
