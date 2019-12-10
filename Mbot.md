@@ -16,6 +16,28 @@ be identical twins (although they still have subtle differences).
 To know a bit more about the robot hardware details check [this](http://users.isr.ist.utl.pt/~jseq/MOnarCH/Deliverables/D2.2.1_update.pdf), in particular pages 48-51 to consult the robot operation manual.
 
 
+##  Safety and Warnings:
+
+1. While working, always maintain the robot charging:
+         
+      1. press out the motor button (red button)
+      2. turn on the charger
+      3. connect the charger to the robot
+      4. press in the motor button (red button)
+      5. wait for the four clicks (sound) to confirm that is charging
+
+
+
+2. Once you finished using the robot, make sure the robot is switched off, by following the steps:
+         
+      1. in the robot's pc (ssh) type in the terminal: `poweroff`
+      2. Once the pc is off, turn off the button 'pc_nav' (white button)
+      3. press out the motor button (red button)
+      4. press out the power button (blue button)
+      5. disconnect the charger from the robot
+      6. turn off the charger
+
+
 ## System Setup
 
 ### Network Setup: 
@@ -57,27 +79,6 @@ export ROS_MASTER_URI=http://<MBOT_IP>:11311 && export ROS_IP=`get_interface_tha
 ```
 
 
-
-##  Safety and Warnings:
-
-1. While working, always maintain the robot charging:
-         
-      1. press out the motor button (red button)
-      2. turn on the charger
-      3. connect the charger to the robot
-      4. press in the motor button (red button)
-      5. wait for the four clicks (sound) to confirm that is charging
-
-
-
-2. Once you finished using the robot, make sure the robot is switched off, by following the steps:
-         
-      1. in the robot's pc (ssh) type in the terminal: `poweroff`
-      2. Once the pc is off, turn off the button 'pc_nav' (white button)
-      3. press out the motor button (red button)
-      4. press out the power button (blue button)
-      5. disconnect the charger from the robot
-      6. turn off the charger
 
    
 
