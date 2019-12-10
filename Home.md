@@ -13,7 +13,7 @@ Welcome to the autonomous_systems wiki!
     - [RAPOSA-NG](raposa-ng)
     - [Mbot](mbot)
 
-
+Always **pay attention to the SAFETY and WARNINGS** notes when using the robots
 
 ## Book time slots with the robots
 
