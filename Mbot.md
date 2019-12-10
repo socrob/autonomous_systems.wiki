@@ -18,7 +18,7 @@ To know a bit more about the robot hardware details check [this](http://users.is
 
 ##  Safety and Warnings:
 
-1. While working, always maintain the robot charging:
+1. While working, **ALWAYS** maintain the robot **charging**:
          
       1. press out the motor button (red button)
       2. turn on the charger
@@ -28,7 +28,7 @@ To know a bit more about the robot hardware details check [this](http://users.is
 
 
 
-2. Once you finished using the robot, make sure the robot is switched off, by following the steps:
+2. Once you finished using the robot, **ALWAYS switch off** the robot, by following the steps:
          
       1. in the robot's pc (ssh) type in the terminal: `poweroff`
       2. Once the pc is off, turn off the button 'pc_nav' (white button)
