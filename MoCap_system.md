@@ -44,7 +44,9 @@ You should have topics from both /mocap_optitrack and /<ROBOT>
 
 ## Wiki Motive-v2
 
-You should use the arrow with 5 markers.
+1. You should use the arrow with 5 markers. 
+2. Select the markers of the arrow (some extra markers might be detected by mistake)
+3. right click (mouse) Select as rigid body
 
 Make sure the software is recognizing your Rigid Body.
 
@@ -52,7 +54,11 @@ Move it around and see the corresponding movement.
 
 The settings should look similar to the following:
 
+(Menu: View -> Data Streaming Pane)
+
 ![Optitrack Streaming Engine](https://github.com/socrob/autonomous_systems/blob/master/resources/img/optitrack_settings.PNG "OptiTrack Streaming Engine")
+
+(Menu: View -> Assets Pane; View -> Rigid Body Pane)
 
 ![Rigid Body](https://github.com/socrob/autonomous_systems/blob/master/resources/img/optitrack_settings_2.PNG "Rigid Body")
 
