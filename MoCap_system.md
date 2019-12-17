@@ -34,13 +34,13 @@ Make sure ROBOT is connected to the Wifi Network: ROAH24
 
 Make sure your PC is connected to the Wifi Network: ROAH24
 
-Run the following command to connect yourself to Raposa with the static IP:
+Run the following command to connect yourself to the robot with the static IP:
 
     export ROS_MASTER_URI=http://<ROBOT_IP>:11311
     
     rostopic list
     
-You should have topics from both /mocap_optitrack and /<ROBOT>
+You should have topics from both `/mocap_optitrack` and `/<ROBOT>`
 
 ## Wiki Motive-v2
 
