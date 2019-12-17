@@ -61,8 +61,8 @@ You should have topics from both `/mocap_optitrack` and `/<ROBOT>`
 
 ![Rigid Body](https://github.com/socrob/autonomous_systems/blob/master/resources/img/optitrack_settings_2.PNG "Rigid Body")
 
-9. launch `mocap_optitrack` package on your pc and check the values published in the `/mocap_optitrack` topics.
-
+9. launch `mocap_optitrack` package on your PC and check the values published in the `/mocap_optitrack` topics.
+10. while moving the robot ensure that the 5 markers are visible - shown in the left/bottom  corner of the Perspective View (certain areas of the room might not visible to the mocap cameras)
 
 ### Acknowledgements
 
