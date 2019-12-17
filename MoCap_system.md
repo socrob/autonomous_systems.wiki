@@ -45,14 +45,13 @@ You should have topics from both `/mocap_optitrack` and `/<ROBOT>`
 ## Wiki Motive-v2
 
 1. You should use the arrow with 5 markers. 
-2. Select the markers of the arrow (some extra markers might be detected by mistake)
-3. right click (mouse) Select as rigid body
-
-Make sure the software is recognizing your Rigid Body.
-
-Move it around and see the corresponding movement.
-
-The settings should look similar to the following:
+2. Cover any unwanted markers present in the environment (mbot has markers on the camera)
+3. Select the markers in Motive-v2 (some extra markers might be detected due errors in reflections)
+4. right click (mouse) Select as Rigid Body
+5. Move it around and see the corresponding movement.
+6. Place the robot in the origin of the testbed (marked on the floor)
+7. Reset the frame of the rigid body to correct the orientation (right-click on the Rigid Body center -> Reset Pivot) 
+8. Ensure the following settings:
 
 (Menu: View -> Data Streaming Pane)
 
@@ -62,8 +61,9 @@ The settings should look similar to the following:
 
 ![Rigid Body](https://github.com/socrob/autonomous_systems/blob/master/resources/img/optitrack_settings_2.PNG "Rigid Body")
 
-This local interface communicates with ROAH24.
+9. launch `mocap_optitrack` package on your pc and check the values published in the `/mocap_optitrack` topics.
+
 
 ### Acknowledgements
 
-Special thanks to the students Pedro Santos, João Pinho, João Freitas and João Revés for developing and sharing this wiki page.
+Special thanks to the students Pedro Santos, João Pinho, João Freitas and João Revés for developing and sharing the original version of this wiki page.
