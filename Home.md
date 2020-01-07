@@ -20,5 +20,3 @@ Always **pay attention to the SAFETY and WARNINGS** notes when using the robots
 * To book the robots you should find the available slots in this [link](https://robotbooking.skedda.com/booking).
 
 * When booking **MBOT** you must also book the @Home Testbed in the [link](https://irsgroup.skedda.com/booking). 
-
-* You can also book time slots for problem solving with the teaching assistant (Rute Luz) in the "Problem Solving" section of the [link](https://robotbooking.skedda.com/booking).
